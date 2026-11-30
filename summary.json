@@ -44,7 +44,7 @@
         "name": "Malik Washington",
         "positionId": 3,
         "proTeamId": 15,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -206,7 +206,7 @@
         "name": "Colston Loveland",
         "positionId": 4,
         "proTeamId": 3,
-        "injuryStatus": "DOUBTFUL",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -392,7 +392,7 @@
         "name": "Tyler Shough",
         "positionId": 1,
         "proTeamId": 18,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -482,7 +482,7 @@
         "name": "Kenneth Walker III",
         "positionId": 2,
         "proTeamId": 12,
-        "injuryStatus": "OUT",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 2
       },
       {
@@ -1000,7 +1000,7 @@
         "name": "Kaden Wetjen",
         "positionId": 3,
         "proTeamId": 23,
-        "injuryStatus": "OUT",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
@@ -1032,7 +1032,7 @@
         "name": "Kimani Vidal",
         "positionId": 2,
         "proTeamId": 24,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "DOUBTFUL",
         "lineupSlotId": 20
       },
       {
@@ -1315,7 +1315,7 @@
         "id": 3917792,
         "name": "Daniel Jones",
         "positionId": 1,
-        "proTeamId": 0,
+        "proTeamId": 1,
         "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
@@ -1624,7 +1624,7 @@
         "name": "Antonio Williams",
         "positionId": 3,
         "proTeamId": 28,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "DOUBTFUL",
         "lineupSlotId": 23
       },
       {
