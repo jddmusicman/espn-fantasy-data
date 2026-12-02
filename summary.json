@@ -44,7 +44,7 @@
         "name": "Malik Washington",
         "positionId": 3,
         "proTeamId": 15,
-        "injuryStatus": "OUT",
+        "injuryStatus": "INJURY_RESERVE",
         "lineupSlotId": 20
       },
       {
@@ -277,7 +277,7 @@
         "id": 4039050,
         "name": "Devin Duvernay",
         "positionId": 3,
-        "proTeamId": 22,
+        "proTeamId": 0,
         "injuryStatus": "ACTIVE",
         "lineupSlotId": 4
       },
@@ -392,7 +392,7 @@
         "name": "Tyler Shough",
         "positionId": 1,
         "proTeamId": 18,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -629,7 +629,7 @@
         "positionId": 2,
         "proTeamId": 20,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 2
+        "lineupSlotId": 20
       },
       {
         "id": 16800,
@@ -653,7 +653,7 @@
         "positionId": 4,
         "proTeamId": 9,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 6
       },
       {
         "id": 3916433,
@@ -661,7 +661,7 @@
         "positionId": 3,
         "proTeamId": 30,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 4
+        "lineupSlotId": 23
       },
       {
         "id": 4036378,
@@ -685,7 +685,7 @@
         "positionId": 3,
         "proTeamId": 12,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 4
       },
       {
         "id": 4361411,
@@ -693,7 +693,7 @@
         "positionId": 4,
         "proTeamId": 23,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 6
+        "lineupSlotId": 20
       },
       {
         "id": 4586312,
@@ -716,7 +716,7 @@
         "name": "Keaton Mitchell",
         "positionId": 2,
         "proTeamId": 24,
-        "injuryStatus": "OUT",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -725,15 +725,15 @@
         "positionId": 2,
         "proTeamId": 5,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 2
       },
       {
         "id": 4832800,
         "name": "Denzel Boston",
         "positionId": 3,
         "proTeamId": 5,
-        "injuryStatus": "OUT",
-        "lineupSlotId": 23
+        "injuryStatus": "QUESTIONABLE",
+        "lineupSlotId": 4
       },
       {
         "id": 4612826,
@@ -741,7 +741,7 @@
         "positionId": 3,
         "proTeamId": 24,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 4
+        "lineupSlotId": 20
       },
       {
         "id": -16024,
@@ -791,7 +791,7 @@
         "positionId": 3,
         "proTeamId": 33,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 23
+        "lineupSlotId": 20
       },
       {
         "id": 4426348,
@@ -871,7 +871,7 @@
         "positionId": 4,
         "proTeamId": 34,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 6
+        "lineupSlotId": 20
       },
       {
         "id": 16737,
@@ -879,7 +879,7 @@
         "positionId": 3,
         "proTeamId": 25,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 23
       },
       {
         "id": 4429059,
@@ -903,7 +903,7 @@
         "positionId": 4,
         "proTeamId": 1,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 6
       }
     ]
   },
@@ -924,14 +924,6 @@
     },
     "players": [
       {
-        "id": 4430737,
-        "name": "Kyren Williams",
-        "positionId": 2,
-        "proTeamId": 14,
-        "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 20
-      },
-      {
         "id": 4426388,
         "name": "Jameson Williams",
         "positionId": 3,
@@ -944,7 +936,7 @@
         "name": "Brock Purdy",
         "positionId": 1,
         "proTeamId": 25,
-        "injuryStatus": "OUT",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -1017,7 +1009,7 @@
         "positionId": 4,
         "proTeamId": 5,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 6
       },
       {
         "id": -16030,
@@ -1026,14 +1018,6 @@
         "proTeamId": 30,
         "injuryStatus": null,
         "lineupSlotId": 16
-      },
-      {
-        "id": 4430968,
-        "name": "Kimani Vidal",
-        "positionId": 2,
-        "proTeamId": 24,
-        "injuryStatus": "DOUBTFUL",
-        "lineupSlotId": 20
       },
       {
         "id": 3917232,
@@ -1049,7 +1033,15 @@
         "positionId": 4,
         "proTeamId": 33,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 6
+        "lineupSlotId": 20
+      },
+      {
+        "id": 4576297,
+        "name": "AJ Barner",
+        "positionId": 4,
+        "proTeamId": 26,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 20
       }
     ]
   },
@@ -1236,7 +1228,7 @@
         "name": "Josh Jacobs",
         "positionId": 2,
         "proTeamId": 9,
-        "injuryStatus": "OUT",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 2
       },
       {
@@ -1260,7 +1252,7 @@
         "name": "Bhayshul Tuten",
         "positionId": 2,
         "proTeamId": 30,
-        "injuryStatus": "OUT",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 2
       },
       {
@@ -1276,7 +1268,7 @@
         "name": "Parker Washington",
         "positionId": 3,
         "proTeamId": 30,
-        "injuryStatus": "OUT",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -1398,7 +1390,7 @@
         "name": "Tee Higgins",
         "positionId": 3,
         "proTeamId": 4,
-        "injuryStatus": "OUT",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -1438,7 +1430,7 @@
         "name": "Juwan Johnson",
         "positionId": 4,
         "proTeamId": 18,
-        "injuryStatus": "OUT",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -1609,7 +1601,7 @@
         "positionId": 2,
         "proTeamId": 26,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 23
       },
       {
         "id": -16017,
@@ -1625,7 +1617,7 @@
         "positionId": 3,
         "proTeamId": 28,
         "injuryStatus": "DOUBTFUL",
-        "lineupSlotId": 23
+        "lineupSlotId": 20
       },
       {
         "id": 4431431,
