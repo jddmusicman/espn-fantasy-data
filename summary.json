@@ -29,7 +29,7 @@
         "positionId": 1,
         "proTeamId": 6,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 0
+        "lineupSlotId": 20
       },
       {
         "id": 4701936,
@@ -77,7 +77,7 @@
         "positionId": 2,
         "proTeamId": 3,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 2
+        "lineupSlotId": 20
       },
       {
         "id": 2976212,
@@ -133,7 +133,7 @@
         "positionId": 1,
         "proTeamId": 26,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 0
       },
       {
         "id": -16023,
@@ -149,7 +149,7 @@
         "positionId": 2,
         "proTeamId": 14,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 2
       }
     ]
   },
@@ -262,7 +262,7 @@
         "name": "Harrison Butker",
         "positionId": 5,
         "proTeamId": 12,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 17
       },
       {
@@ -409,7 +409,7 @@
         "positionId": 16,
         "proTeamId": 16,
         "injuryStatus": null,
-        "lineupSlotId": 16
+        "lineupSlotId": 20
       },
       {
         "id": 4431299,
@@ -441,7 +441,7 @@
         "positionId": 16,
         "proTeamId": 7,
         "injuryStatus": null,
-        "lineupSlotId": 20
+        "lineupSlotId": 16
       },
       {
         "id": -16025,
@@ -538,7 +538,7 @@
         "name": "Matthew Stafford",
         "positionId": 1,
         "proTeamId": 14,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -644,7 +644,7 @@
         "name": "Joe Burrow",
         "positionId": 1,
         "proTeamId": 4,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 0
       },
       {
@@ -672,14 +672,6 @@
         "lineupSlotId": 20
       },
       {
-        "id": 4571557,
-        "name": "Spencer Shrader",
-        "positionId": 5,
-        "proTeamId": 11,
-        "injuryStatus": "ACTIVE",
-        "lineupSlotId": 17
-      },
-      {
         "id": 4428331,
         "name": "Rashee Rice",
         "positionId": 3,
@@ -692,15 +684,7 @@
         "name": "Pat Freiermuth",
         "positionId": 4,
         "proTeamId": 23,
-        "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
-      },
-      {
-        "id": 4586312,
-        "name": "Jaylin Noel",
-        "positionId": 3,
-        "proTeamId": 34,
-        "injuryStatus": "INJURY_RESERVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -717,7 +701,7 @@
         "positionId": 2,
         "proTeamId": 24,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 20
+        "lineupSlotId": 2
       },
       {
         "id": 5081397,
@@ -725,7 +709,7 @@
         "positionId": 2,
         "proTeamId": 5,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 2
+        "lineupSlotId": 20
       },
       {
         "id": 4832800,
@@ -733,7 +717,7 @@
         "positionId": 3,
         "proTeamId": 5,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 4
+        "lineupSlotId": 20
       },
       {
         "id": 4612826,
@@ -741,13 +725,29 @@
         "positionId": 3,
         "proTeamId": 24,
         "injuryStatus": "ACTIVE",
+        "lineupSlotId": 4
+      },
+      {
+        "id": 5081335,
+        "name": "Drew Stevens",
+        "positionId": 5,
+        "proTeamId": 28,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 17
+      },
+      {
+        "id": 5082424,
+        "name": "Dominic Zvada",
+        "positionId": 5,
+        "proTeamId": 19,
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
-        "id": -16024,
-        "name": "Chargers D/ST",
+        "id": -16009,
+        "name": "Packers D/ST",
         "positionId": 16,
-        "proTeamId": 24,
+        "proTeamId": 9,
         "injuryStatus": null,
         "lineupSlotId": 16
       }
@@ -846,7 +846,7 @@
         "name": "Ollie Gordon II",
         "positionId": 2,
         "proTeamId": 15,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 2
       },
       {
@@ -960,7 +960,7 @@
         "name": "KaVontae Turpin",
         "positionId": 3,
         "proTeamId": 6,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 23
       },
       {
@@ -1066,7 +1066,7 @@
         "name": "James Cook III",
         "positionId": 2,
         "proTeamId": 2,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 2
       },
       {
@@ -1106,7 +1106,7 @@
         "name": "DK Metcalf",
         "positionId": 3,
         "proTeamId": 23,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 4
       },
       {
@@ -1154,7 +1154,7 @@
         "name": "Jadarian Price",
         "positionId": 2,
         "proTeamId": 26,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -1260,7 +1260,7 @@
         "name": "Michael Pittman Jr.",
         "positionId": 3,
         "proTeamId": 23,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -1375,7 +1375,7 @@
         "positionId": 3,
         "proTeamId": 34,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 4
       },
       {
         "id": 4596448,
@@ -1455,7 +1455,7 @@
         "positionId": 3,
         "proTeamId": 25,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 4
+        "lineupSlotId": 20
       },
       {
         "id": 4241478,
