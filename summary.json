@@ -36,7 +36,7 @@
         "name": "Matthew Golden",
         "positionId": 3,
         "proTeamId": 9,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 4
       },
       {
@@ -52,7 +52,7 @@
         "name": "RJ Harvey",
         "positionId": 2,
         "proTeamId": 7,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 21
       },
       {
@@ -100,7 +100,7 @@
         "name": "Myles Price",
         "positionId": 3,
         "proTeamId": 16,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -230,7 +230,7 @@
         "name": "Christian Watson",
         "positionId": 3,
         "proTeamId": 9,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 23
       },
       {
@@ -336,7 +336,7 @@
         "name": "Malik Nabers",
         "positionId": 3,
         "proTeamId": 19,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 4
       },
       {
@@ -578,7 +578,7 @@
         "name": "Jalen McMillan",
         "positionId": 3,
         "proTeamId": 27,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
@@ -644,7 +644,7 @@
         "name": "Joe Burrow",
         "positionId": 1,
         "proTeamId": 4,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 0
       },
       {
@@ -716,7 +716,7 @@
         "name": "Denzel Boston",
         "positionId": 3,
         "proTeamId": 5,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
@@ -798,7 +798,7 @@
         "name": "Jayden Daniels",
         "positionId": 1,
         "proTeamId": 28,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 0
       },
       {
@@ -878,7 +878,7 @@
         "name": "Mike Evans",
         "positionId": 3,
         "proTeamId": 25,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 23
       },
       {
@@ -929,7 +929,7 @@
         "positionId": 3,
         "proTeamId": 8,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 23
       },
       {
         "id": 4361741,
@@ -961,7 +961,7 @@
         "positionId": 3,
         "proTeamId": 6,
         "injuryStatus": "OUT",
-        "lineupSlotId": 23
+        "lineupSlotId": 20
       },
       {
         "id": 4696981,
@@ -969,7 +969,7 @@
         "positionId": 2,
         "proTeamId": 19,
         "injuryStatus": "OUT",
-        "lineupSlotId": 2
+        "lineupSlotId": 20
       },
       {
         "id": 4361370,
@@ -1042,6 +1042,14 @@
         "proTeamId": 26,
         "injuryStatus": "ACTIVE",
         "lineupSlotId": 6
+      },
+      {
+        "id": 3068267,
+        "name": "Austin Ekeler",
+        "positionId": 2,
+        "proTeamId": 28,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 2
       }
     ]
   },
@@ -1090,7 +1098,7 @@
         "name": "Carnell Tate",
         "positionId": 3,
         "proTeamId": 10,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
@@ -1228,7 +1236,7 @@
         "name": "Josh Jacobs",
         "positionId": 2,
         "proTeamId": 9,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 2
       },
       {
@@ -1390,7 +1398,7 @@
         "name": "Tee Higgins",
         "positionId": 3,
         "proTeamId": 4,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -1462,7 +1470,7 @@
         "name": "DeVonta Smith",
         "positionId": 3,
         "proTeamId": 21,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
