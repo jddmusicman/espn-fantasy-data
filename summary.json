@@ -222,7 +222,7 @@
         "name": "Christian Watson",
         "positionId": 3,
         "proTeamId": 9,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 23
       },
       {
@@ -530,7 +530,7 @@
         "name": "Matthew Stafford",
         "positionId": 1,
         "proTeamId": 14,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
@@ -621,7 +621,7 @@
         "positionId": 2,
         "proTeamId": 20,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 2
       },
       {
         "id": 16800,
@@ -653,7 +653,7 @@
         "positionId": 3,
         "proTeamId": 30,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 23
+        "lineupSlotId": 20
       },
       {
         "id": 4036378,
@@ -669,7 +669,7 @@
         "positionId": 3,
         "proTeamId": 12,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 4
+        "lineupSlotId": 20
       },
       {
         "id": 4361411,
@@ -693,7 +693,7 @@
         "positionId": 2,
         "proTeamId": 24,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 2
+        "lineupSlotId": 23
       },
       {
         "id": 5081397,
@@ -709,7 +709,7 @@
         "positionId": 3,
         "proTeamId": 5,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 20
+        "lineupSlotId": 4
       },
       {
         "id": 4612826,
@@ -720,14 +720,6 @@
         "lineupSlotId": 4
       },
       {
-        "id": 5081335,
-        "name": "Drew Stevens",
-        "positionId": 5,
-        "proTeamId": 28,
-        "injuryStatus": "ACTIVE",
-        "lineupSlotId": 17
-      },
-      {
         "id": 5082424,
         "name": "Dominic Zvada",
         "positionId": 5,
@@ -736,12 +728,20 @@
         "lineupSlotId": 20
       },
       {
-        "id": -16009,
-        "name": "Packers D/ST",
+        "id": -16003,
+        "name": "Bears D/ST",
         "positionId": 16,
-        "proTeamId": 9,
+        "proTeamId": 3,
         "injuryStatus": null,
         "lineupSlotId": 16
+      },
+      {
+        "id": 4689936,
+        "name": "Jake Bates",
+        "positionId": 5,
+        "proTeamId": 8,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 17
       }
     ]
   },
@@ -1228,7 +1228,7 @@
         "name": "Josh Jacobs",
         "positionId": 2,
         "proTeamId": 9,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 2
       },
       {
@@ -1536,7 +1536,7 @@
         "name": "D'Andre Swift",
         "positionId": 2,
         "proTeamId": 3,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 2
       },
       {
@@ -1544,7 +1544,7 @@
         "name": "Caleb Williams",
         "positionId": 1,
         "proTeamId": 3,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
