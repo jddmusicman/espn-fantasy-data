@@ -190,7 +190,7 @@
         "name": "Quinshon Judkins",
         "positionId": 2,
         "proTeamId": 5,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 2
       },
       {
@@ -672,14 +672,6 @@
         "lineupSlotId": 20
       },
       {
-        "id": 4361411,
-        "name": "Pat Freiermuth",
-        "positionId": 4,
-        "proTeamId": 23,
-        "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
-      },
-      {
         "id": 4428718,
         "name": "Tre Tucker",
         "positionId": 3,
@@ -742,6 +734,14 @@
         "proTeamId": 8,
         "injuryStatus": "ACTIVE",
         "lineupSlotId": 17
+      },
+      {
+        "id": 5083076,
+        "name": "Harold Fannin Jr.",
+        "positionId": 4,
+        "proTeamId": 5,
+        "injuryStatus": "QUESTIONABLE",
+        "lineupSlotId": 20
       }
     ]
   },
@@ -838,7 +838,7 @@
         "name": "Ollie Gordon II",
         "positionId": 2,
         "proTeamId": 15,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "DOUBTFUL",
         "lineupSlotId": 2
       },
       {
@@ -1276,7 +1276,7 @@
         "name": "Dallas Goedert",
         "positionId": 4,
         "proTeamId": 21,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "DOUBTFUL",
         "lineupSlotId": 6
       },
       {
