@@ -254,7 +254,7 @@
         "name": "Harrison Butker",
         "positionId": 5,
         "proTeamId": 12,
-        "injuryStatus": "OUT",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 17
       },
       {
@@ -644,7 +644,7 @@
         "name": "Tucker Kraft",
         "positionId": 4,
         "proTeamId": 9,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 6
       },
       {
@@ -870,7 +870,7 @@
         "name": "Mike Evans",
         "positionId": 3,
         "proTeamId": 25,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 23
       },
       {
@@ -984,7 +984,7 @@
         "name": "Kaden Wetjen",
         "positionId": 3,
         "proTeamId": 23,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -1138,7 +1138,7 @@
         "name": "Kyle Williams",
         "positionId": 3,
         "proTeamId": 17,
-        "injuryStatus": "OUT",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
@@ -1252,7 +1252,7 @@
         "name": "Bhayshul Tuten",
         "positionId": 2,
         "proTeamId": 30,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 2
       },
       {
@@ -1316,7 +1316,7 @@
         "name": "Chris Rodriguez Jr.",
         "positionId": 2,
         "proTeamId": 30,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -1454,7 +1454,7 @@
         "name": "Deebo Samuel Sr.",
         "positionId": 3,
         "proTeamId": 25,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
