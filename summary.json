@@ -238,7 +238,7 @@
         "name": "Rashid Shaheed",
         "positionId": 3,
         "proTeamId": 26,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 21
       },
       {
@@ -810,14 +810,6 @@
         "lineupSlotId": 2
       },
       {
-        "id": 3054850,
-        "name": "Alvin Kamara",
-        "positionId": 2,
-        "proTeamId": 18,
-        "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
-      },
-      {
         "id": 4695883,
         "name": "Jalen Coker",
         "positionId": 3,
@@ -858,14 +850,6 @@
         "lineupSlotId": 17
       },
       {
-        "id": 3117256,
-        "name": "Dalton Schultz",
-        "positionId": 4,
-        "proTeamId": 34,
-        "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
-      },
-      {
         "id": 16737,
         "name": "Mike Evans",
         "positionId": 3,
@@ -882,20 +866,36 @@
         "lineupSlotId": 2
       },
       {
-        "id": -16034,
-        "name": "Texans D/ST",
-        "positionId": 16,
-        "proTeamId": 34,
-        "injuryStatus": null,
-        "lineupSlotId": 20
-      },
-      {
         "id": 4360248,
         "name": "Kyle Pitts Sr.",
         "positionId": 4,
         "proTeamId": 1,
         "injuryStatus": "ACTIVE",
         "lineupSlotId": 6
+      },
+      {
+        "id": -16020,
+        "name": "Jets D/ST",
+        "positionId": 16,
+        "proTeamId": 20,
+        "injuryStatus": null,
+        "lineupSlotId": 20
+      },
+      {
+        "id": 3046439,
+        "name": "Hunter Henry",
+        "positionId": 4,
+        "proTeamId": 17,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 20
+      },
+      {
+        "id": 4373678,
+        "name": "Khalil Shakir",
+        "positionId": 3,
+        "proTeamId": 2,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 20
       }
     ]
   },
@@ -1276,7 +1276,7 @@
         "name": "Dallas Goedert",
         "positionId": 4,
         "proTeamId": 21,
-        "injuryStatus": "DOUBTFUL",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 6
       },
       {
@@ -1536,7 +1536,7 @@
         "name": "D'Andre Swift",
         "positionId": 2,
         "proTeamId": 3,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
