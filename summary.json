@@ -830,7 +830,7 @@
         "name": "Ollie Gordon II",
         "positionId": 2,
         "proTeamId": 15,
-        "injuryStatus": "DOUBTFUL",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -1382,7 +1382,7 @@
         "name": "Bucky Irving",
         "positionId": 2,
         "proTeamId": 27,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 2
       },
       {
@@ -1414,7 +1414,7 @@
         "name": "T.J. Hockenson",
         "positionId": 4,
         "proTeamId": 16,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 6
       },
       {
