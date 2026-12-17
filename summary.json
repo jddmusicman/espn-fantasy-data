@@ -222,7 +222,7 @@
         "name": "Christian Watson",
         "positionId": 3,
         "proTeamId": 9,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 23
       },
       {
@@ -921,7 +921,7 @@
         "positionId": 3,
         "proTeamId": 8,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 4
+        "lineupSlotId": 23
       },
       {
         "id": 4361741,
@@ -953,7 +953,7 @@
         "positionId": 3,
         "proTeamId": 6,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 20
+        "lineupSlotId": 4
       },
       {
         "id": 4696981,
@@ -961,7 +961,7 @@
         "positionId": 2,
         "proTeamId": 19,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 23
+        "lineupSlotId": 20
       },
       {
         "id": 4361370,
@@ -977,7 +977,7 @@
         "positionId": 5,
         "proTeamId": 16,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 17
       },
       {
         "id": 5081338,
@@ -1009,7 +1009,7 @@
         "positionId": 5,
         "proTeamId": 2,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 17
+        "lineupSlotId": 20
       },
       {
         "id": 3116365,
@@ -1025,7 +1025,7 @@
         "positionId": 4,
         "proTeamId": 26,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 6
+        "lineupSlotId": 20
       },
       {
         "id": 3068267,
@@ -1041,7 +1041,7 @@
         "positionId": 4,
         "proTeamId": 27,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 6
       }
     ]
   },
