@@ -69,7 +69,7 @@
         "positionId": 3,
         "proTeamId": 4,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 4
+        "lineupSlotId": 20
       },
       {
         "id": 4608686,
@@ -88,14 +88,6 @@
         "lineupSlotId": 20
       },
       {
-        "id": 4430656,
-        "name": "Myles Price",
-        "positionId": 3,
-        "proTeamId": 16,
-        "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 20
-      },
-      {
         "id": 4360635,
         "name": "Chig Okonkwo",
         "positionId": 4,
@@ -109,7 +101,7 @@
         "positionId": 2,
         "proTeamId": 24,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 23
+        "lineupSlotId": 20
       },
       {
         "id": 4686361,
@@ -136,12 +128,20 @@
         "lineupSlotId": 20
       },
       {
-        "id": 4360698,
-        "name": "Joe Milton III",
-        "positionId": 1,
-        "proTeamId": 21,
+        "id": 4575131,
+        "name": "Jacory Croskey-Merritt",
+        "positionId": 2,
+        "proTeamId": 28,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 23
+      },
+      {
+        "id": 4600981,
+        "name": "Pat Bryant",
+        "positionId": 3,
+        "proTeamId": 7,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 4
       }
     ]
   },
