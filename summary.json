@@ -190,7 +190,7 @@
         "name": "Quinshon Judkins",
         "positionId": 2,
         "proTeamId": 5,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 2
       },
       {
@@ -636,7 +636,7 @@
         "name": "Joe Burrow",
         "positionId": 1,
         "proTeamId": 4,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 0
       },
       {
@@ -870,7 +870,7 @@
         "name": "Kyle Pitts Sr.",
         "positionId": 4,
         "proTeamId": 1,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 6
       },
       {
@@ -1382,7 +1382,7 @@
         "name": "Bucky Irving",
         "positionId": 2,
         "proTeamId": 27,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -1398,7 +1398,7 @@
         "name": "Trevor Lawrence",
         "positionId": 1,
         "proTeamId": 30,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
