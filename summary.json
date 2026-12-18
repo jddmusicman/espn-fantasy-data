@@ -124,7 +124,7 @@
         "name": "Kyren Williams",
         "positionId": 2,
         "proTeamId": 14,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
@@ -831,7 +831,7 @@
         "positionId": 2,
         "proTeamId": 15,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 20
+        "lineupSlotId": 2
       },
       {
         "id": -16026,
@@ -854,7 +854,7 @@
         "name": "Mike Evans",
         "positionId": 3,
         "proTeamId": 25,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
@@ -863,7 +863,7 @@
         "positionId": 2,
         "proTeamId": 34,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 2
+        "lineupSlotId": 20
       },
       {
         "id": 4360248,
@@ -1367,7 +1367,7 @@
         "positionId": 2,
         "proTeamId": 33,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 2
       },
       {
         "id": 4258173,
@@ -1383,7 +1383,7 @@
         "positionId": 2,
         "proTeamId": 27,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 2
+        "lineupSlotId": 20
       },
       {
         "id": 4239993,
@@ -1415,7 +1415,7 @@
         "positionId": 4,
         "proTeamId": 16,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 6
+        "lineupSlotId": 20
       },
       {
         "id": 4432577,
@@ -1431,7 +1431,7 @@
         "positionId": 4,
         "proTeamId": 18,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 6
       },
       {
         "id": 4249087,
@@ -1439,7 +1439,7 @@
         "positionId": 5,
         "proTeamId": 13,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 17
       },
       {
         "id": -16028,
@@ -1454,7 +1454,7 @@
         "name": "Deebo Samuel Sr.",
         "positionId": 3,
         "proTeamId": 25,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 4
       },
       {
@@ -1479,7 +1479,7 @@
         "positionId": 5,
         "proTeamId": 24,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 17
+        "lineupSlotId": 20
       }
     ]
   },
