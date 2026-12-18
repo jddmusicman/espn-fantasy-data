@@ -645,7 +645,7 @@
         "positionId": 4,
         "proTeamId": 9,
         "injuryStatus": "INJURY_RESERVE",
-        "lineupSlotId": 6
+        "lineupSlotId": 20
       },
       {
         "id": 3916433,
@@ -653,7 +653,7 @@
         "positionId": 3,
         "proTeamId": 30,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 4
       },
       {
         "id": 4036378,
@@ -701,7 +701,7 @@
         "positionId": 3,
         "proTeamId": 5,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 4
+        "lineupSlotId": 20
       },
       {
         "id": 4612826,
@@ -741,7 +741,7 @@
         "positionId": 4,
         "proTeamId": 5,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 20
+        "lineupSlotId": 6
       }
     ]
   },
@@ -854,7 +854,7 @@
         "name": "Mike Evans",
         "positionId": 3,
         "proTeamId": 25,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -1454,7 +1454,7 @@
         "name": "Deebo Samuel Sr.",
         "positionId": 3,
         "proTeamId": 25,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 4
       },
       {
