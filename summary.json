@@ -269,7 +269,7 @@
         "id": 4039050,
         "name": "Devin Duvernay",
         "positionId": 3,
-        "proTeamId": 0,
+        "proTeamId": 33,
         "injuryStatus": "ACTIVE",
         "lineupSlotId": 4
       },
@@ -586,7 +586,7 @@
         "name": "Tyler Loop",
         "positionId": 5,
         "proTeamId": 33,
-        "injuryStatus": "INJURY_RESERVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 17
       }
     ]
@@ -653,7 +653,7 @@
         "positionId": 3,
         "proTeamId": 30,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 4
+        "lineupSlotId": 20
       },
       {
         "id": 4036378,
@@ -701,7 +701,7 @@
         "positionId": 3,
         "proTeamId": 5,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 20
+        "lineupSlotId": 4
       },
       {
         "id": 4612826,
@@ -1592,7 +1592,7 @@
         "name": "Zach Charbonnet",
         "positionId": 2,
         "proTeamId": 26,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 2
       },
       {
