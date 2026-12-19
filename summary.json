@@ -352,7 +352,7 @@
         "name": "Rhamondre Stevenson",
         "positionId": 2,
         "proTeamId": 17,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 2
       },
       {
@@ -1399,7 +1399,7 @@
         "positionId": 1,
         "proTeamId": 30,
         "injuryStatus": "OUT",
-        "lineupSlotId": 20
+        "lineupSlotId": 21
       },
       {
         "id": 4241416,
@@ -1423,7 +1423,7 @@
         "positionId": 1,
         "proTeamId": 34,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 0
+        "lineupSlotId": 20
       },
       {
         "id": 3929645,
@@ -1480,6 +1480,14 @@
         "proTeamId": 24,
         "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
+      },
+      {
+        "id": 4429084,
+        "name": "Anthony Richardson Sr.",
+        "positionId": 1,
+        "proTeamId": 11,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 0
       }
     ]
   },
