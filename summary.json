@@ -586,7 +586,7 @@
         "name": "Tyler Loop",
         "positionId": 5,
         "proTeamId": 33,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 17
       }
     ]
@@ -700,7 +700,7 @@
         "name": "Denzel Boston",
         "positionId": 3,
         "proTeamId": 5,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 4
       },
       {
@@ -716,7 +716,7 @@
         "name": "Dominic Zvada",
         "positionId": 5,
         "proTeamId": 19,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -830,7 +830,7 @@
         "name": "Ollie Gordon II",
         "positionId": 2,
         "proTeamId": 15,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -984,7 +984,7 @@
         "name": "Kaden Wetjen",
         "positionId": 3,
         "proTeamId": 23,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -1090,7 +1090,7 @@
         "name": "Carnell Tate",
         "positionId": 3,
         "proTeamId": 10,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -1186,7 +1186,7 @@
         "name": "Chris Boswell",
         "positionId": 5,
         "proTeamId": 23,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 17
       }
     ]
@@ -1220,7 +1220,7 @@
         "name": "Drake London",
         "positionId": 3,
         "proTeamId": 1,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 4
       },
       {
