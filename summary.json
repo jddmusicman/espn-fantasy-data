@@ -20,7 +20,7 @@
         "name": "Saquon Barkley",
         "positionId": 2,
         "proTeamId": 21,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -1521,7 +1521,7 @@
         "positionId": 2,
         "proTeamId": 4,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 2
       },
       {
         "id": 4685472,
@@ -1592,16 +1592,8 @@
         "name": "Zach Charbonnet",
         "positionId": 2,
         "proTeamId": 26,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 2
-      },
-      {
-        "id": -16017,
-        "name": "Patriots D/ST",
-        "positionId": 16,
-        "proTeamId": 17,
-        "injuryStatus": null,
-        "lineupSlotId": 16
       },
       {
         "id": 4431431,
@@ -1625,7 +1617,7 @@
         "positionId": 2,
         "proTeamId": 8,
         "injuryStatus": "OUT",
-        "lineupSlotId": 2
+        "lineupSlotId": 20
       },
       {
         "id": 4869461,
@@ -1634,6 +1626,14 @@
         "proTeamId": 9,
         "injuryStatus": "ACTIVE",
         "lineupSlotId": 17
+      },
+      {
+        "id": -16027,
+        "name": "Buccaneers D/ST",
+        "positionId": 16,
+        "proTeamId": 27,
+        "injuryStatus": null,
+        "lineupSlotId": 16
       }
     ]
   }
