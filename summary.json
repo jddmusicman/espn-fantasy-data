@@ -831,7 +831,7 @@
         "positionId": 2,
         "proTeamId": 15,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 2
+        "lineupSlotId": 20
       },
       {
         "id": -16026,
@@ -855,14 +855,6 @@
         "positionId": 3,
         "proTeamId": 25,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 20
-      },
-      {
-        "id": 4429059,
-        "name": "Woody Marks",
-        "positionId": 2,
-        "proTeamId": 34,
-        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
@@ -896,6 +888,14 @@
         "proTeamId": 2,
         "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
+      },
+      {
+        "id": 4430871,
+        "name": "Sean Tucker",
+        "positionId": 2,
+        "proTeamId": 27,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 2
       }
     ]
   },
