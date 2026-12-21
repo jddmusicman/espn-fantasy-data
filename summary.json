@@ -716,7 +716,7 @@
         "name": "Dominic Zvada",
         "positionId": 5,
         "proTeamId": 19,
-        "injuryStatus": "OUT",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
@@ -984,7 +984,7 @@
         "name": "Kaden Wetjen",
         "positionId": 3,
         "proTeamId": 23,
-        "injuryStatus": "OUT",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
