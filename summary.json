@@ -254,7 +254,7 @@
         "name": "Harrison Butker",
         "positionId": 5,
         "proTeamId": 12,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 17
       },
       {
@@ -1162,7 +1162,7 @@
         "name": "Xavier Hutchinson",
         "positionId": 3,
         "proTeamId": 34,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 4
       },
       {
@@ -1462,7 +1462,7 @@
         "name": "DeVonta Smith",
         "positionId": 3,
         "proTeamId": 21,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
