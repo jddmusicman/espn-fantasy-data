@@ -5,11 +5,11 @@
     "owner": "espn26786065",
     "record": {
       "gamesBack": 3.5,
-      "losses": 7,
-      "percentage": 0.4166666666666667,
-      "pointsAgainst": 1526.4,
-      "pointsFor": 1439.1,
-      "streakLength": 2,
+      "losses": 8,
+      "percentage": 0.38461538461538464,
+      "pointsAgainst": 1654.7,
+      "pointsFor": 1549.04,
+      "streakLength": 3,
       "streakType": "LOSS",
       "ties": 0,
       "wins": 5
@@ -150,7 +150,7 @@
     "teamName": "",
     "owner": "ESPNFAN2427922229",
     "record": {
-      "gamesBack": 3.0,
+      "gamesBack": 2.5,
       "losses": 7,
       "percentage": 0.46153846153846156,
       "pointsAgainst": 1364.44,
@@ -304,15 +304,15 @@
     "teamName": "",
     "owner": "Hogwild270",
     "record": {
-      "gamesBack": 3.0,
+      "gamesBack": 2.0,
       "losses": 7,
-      "percentage": 0.46153846153846156,
-      "pointsAgainst": 1486.9199999999998,
-      "pointsFor": 1529.6599999999999,
-      "streakLength": 4,
+      "percentage": 0.5,
+      "pointsAgainst": 1578.3999999999999,
+      "pointsFor": 1669.1399999999999,
+      "streakLength": 5,
       "streakType": "WIN",
       "ties": 0,
-      "wins": 6
+      "wins": 7
     },
     "players": [
       {
@@ -451,11 +451,11 @@
     "owner": "ESPNFAN2955448782",
     "record": {
       "gamesBack": 7.0,
-      "losses": 11,
-      "percentage": 0.15384615384615385,
-      "pointsAgainst": 1582.8999999999999,
-      "pointsFor": 953.0000000000001,
-      "streakLength": 10,
+      "losses": 12,
+      "percentage": 0.14285714285714285,
+      "pointsAgainst": 1682.06,
+      "pointsFor": 1031.4,
+      "streakLength": 11,
       "streakType": "LOSS",
       "ties": 0,
       "wins": 2
@@ -597,12 +597,12 @@
     "owner": "kasscopelin",
     "record": {
       "gamesBack": 2.5,
-      "losses": 6,
-      "percentage": 0.5,
-      "pointsAgainst": 1210.3400000000001,
-      "pointsFor": 1343.3200000000002,
+      "losses": 7,
+      "percentage": 0.46153846153846156,
+      "pointsAgainst": 1312.5800000000002,
+      "pointsFor": 1443.2000000000003,
       "streakLength": 1,
-      "streakType": "WIN",
+      "streakType": "LOSS",
       "ties": 0,
       "wins": 6
     },
@@ -750,15 +750,15 @@
     "teamName": "",
     "owner": "ESPNFAN6362993970",
     "record": {
-      "gamesBack": 2.0,
+      "gamesBack": 1.0,
       "losses": 6,
-      "percentage": 0.5384615384615384,
-      "pointsAgainst": 1415.3400000000001,
-      "pointsFor": 1395.02,
+      "percentage": 0.5714285714285714,
+      "pointsAgainst": 1528.6200000000001,
+      "pointsFor": 1537.22,
       "streakLength": 1,
-      "streakType": "LOSS",
+      "streakType": "WIN",
       "ties": 0,
-      "wins": 7
+      "wins": 8
     },
     "players": [
       {
@@ -905,12 +905,12 @@
     "owner": "ESPNFAN6285876402",
     "record": {
       "gamesBack": 1.0,
-      "losses": 5,
-      "percentage": 0.6153846153846154,
-      "pointsAgainst": 1467.3999999999999,
-      "pointsFor": 1591.9199999999998,
+      "losses": 6,
+      "percentage": 0.5714285714285714,
+      "pointsAgainst": 1609.6,
+      "pointsFor": 1705.1999999999998,
       "streakLength": 1,
-      "streakType": "WIN",
+      "streakType": "LOSS",
       "ties": 0,
       "wins": 8
     },
@@ -1050,15 +1050,15 @@
     "teamName": "",
     "owner": "Matt78187",
     "record": {
-      "gamesBack": 3.5,
+      "gamesBack": 2.5,
       "losses": 7,
-      "percentage": 0.4166666666666667,
-      "pointsAgainst": 1424.92,
-      "pointsFor": 1373.74,
-      "streakLength": 1,
+      "percentage": 0.46153846153846156,
+      "pointsAgainst": 1503.3200000000002,
+      "pointsFor": 1472.9,
+      "streakLength": 2,
       "streakType": "WIN",
       "ties": 0,
-      "wins": 5
+      "wins": 6
     },
     "players": [
       {
@@ -1196,15 +1196,15 @@
     "teamName": "",
     "owner": "orbie5150",
     "record": {
-      "gamesBack": 1.0,
+      "gamesBack": 0.0,
       "losses": 5,
-      "percentage": 0.6153846153846154,
-      "pointsAgainst": 1331.88,
-      "pointsFor": 1348.94,
-      "streakLength": 2,
+      "percentage": 0.6428571428571429,
+      "pointsAgainst": 1431.7600000000002,
+      "pointsFor": 1451.18,
+      "streakLength": 3,
       "streakType": "WIN",
       "ties": 0,
-      "wins": 8
+      "wins": 9
     },
     "players": [
       {
@@ -1342,15 +1342,15 @@
     "teamName": "",
     "owner": "ESPNfan2474243723",
     "record": {
-      "gamesBack": 1.0,
+      "gamesBack": 0.0,
       "losses": 5,
-      "percentage": 0.6153846153846154,
-      "pointsAgainst": 1439.34,
-      "pointsFor": 1679.4800000000002,
+      "percentage": 0.6428571428571429,
+      "pointsAgainst": 1549.28,
+      "pointsFor": 1807.7800000000002,
       "streakLength": 1,
-      "streakType": "LOSS",
+      "streakType": "WIN",
       "ties": 0,
-      "wins": 8
+      "wins": 9
     },
     "players": [
       {
@@ -1497,12 +1497,12 @@
     "owner": "Zachdigby",
     "record": {
       "gamesBack": 0.0,
-      "losses": 4,
-      "percentage": 0.6923076923076923,
-      "pointsAgainst": 1358.9600000000003,
-      "pointsFor": 1610.86,
+      "losses": 5,
+      "percentage": 0.6428571428571429,
+      "pointsAgainst": 1498.4400000000003,
+      "pointsFor": 1702.34,
       "streakLength": 1,
-      "streakType": "WIN",
+      "streakType": "LOSS",
       "ties": 0,
       "wins": 9
     },
