@@ -1423,7 +1423,7 @@
         "positionId": 1,
         "proTeamId": 34,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 0
       },
       {
         "id": 3929645,
@@ -1463,7 +1463,7 @@
         "positionId": 3,
         "proTeamId": 21,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 23
       },
       {
         "id": 4040761,
@@ -1471,7 +1471,7 @@
         "positionId": 2,
         "proTeamId": 19,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 23
+        "lineupSlotId": 20
       },
       {
         "id": 4362081,
@@ -1487,7 +1487,7 @@
         "positionId": 1,
         "proTeamId": 11,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 0
+        "lineupSlotId": 20
       }
     ]
   },
