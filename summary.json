@@ -921,7 +921,7 @@
         "positionId": 3,
         "proTeamId": 8,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 23
+        "lineupSlotId": 20
       },
       {
         "id": 4361741,
@@ -993,15 +993,7 @@
         "positionId": 2,
         "proTeamId": 12,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 2
-      },
-      {
-        "id": -16030,
-        "name": "Jaguars D/ST",
-        "positionId": 16,
-        "proTeamId": 30,
-        "injuryStatus": null,
-        "lineupSlotId": 16
+        "lineupSlotId": 23
       },
       {
         "id": 3917232,
@@ -1042,6 +1034,22 @@
         "proTeamId": 27,
         "injuryStatus": "ACTIVE",
         "lineupSlotId": 6
+      },
+      {
+        "id": 4038441,
+        "name": "Justice Hill",
+        "positionId": 2,
+        "proTeamId": 33,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 2
+      },
+      {
+        "id": -16024,
+        "name": "Chargers D/ST",
+        "positionId": 16,
+        "proTeamId": 24,
+        "injuryStatus": null,
+        "lineupSlotId": 16
       }
     ]
   },
@@ -1367,7 +1375,7 @@
         "positionId": 2,
         "proTeamId": 33,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 2
+        "lineupSlotId": 20
       },
       {
         "id": 4258173,
@@ -1391,7 +1399,7 @@
         "positionId": 1,
         "proTeamId": 30,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 20
+        "lineupSlotId": 0
       },
       {
         "id": 4241416,
@@ -1415,7 +1423,7 @@
         "positionId": 1,
         "proTeamId": 34,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 0
+        "lineupSlotId": 20
       },
       {
         "id": 3929645,
@@ -1434,14 +1442,6 @@
         "lineupSlotId": 17
       },
       {
-        "id": -16028,
-        "name": "Commanders D/ST",
-        "positionId": 16,
-        "proTeamId": 28,
-        "injuryStatus": null,
-        "lineupSlotId": 16
-      },
-      {
         "id": 3126486,
         "name": "Deebo Samuel Sr.",
         "positionId": 3,
@@ -1458,14 +1458,6 @@
         "lineupSlotId": 23
       },
       {
-        "id": 4040761,
-        "name": "Devin Singletary",
-        "positionId": 2,
-        "proTeamId": 19,
-        "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
-      },
-      {
         "id": 4362081,
         "name": "Cameron Dicker",
         "positionId": 5,
@@ -1480,6 +1472,22 @@
         "proTeamId": 11,
         "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
+      },
+      {
+        "id": 4887558,
+        "name": "Emanuel Wilson",
+        "positionId": 2,
+        "proTeamId": 26,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 2
+      },
+      {
+        "id": -16034,
+        "name": "Texans D/ST",
+        "positionId": 16,
+        "proTeamId": 34,
+        "injuryStatus": null,
+        "lineupSlotId": 16
       }
     ]
   },
