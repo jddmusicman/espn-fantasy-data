@@ -1083,7 +1083,7 @@
         "positionId": 2,
         "proTeamId": 6,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 2
       },
       {
         "id": 4871023,
@@ -1147,7 +1147,7 @@
         "positionId": 2,
         "proTeamId": 11,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 2
+        "lineupSlotId": 20
       },
       {
         "id": 4685512,
@@ -1174,20 +1174,20 @@
         "lineupSlotId": 0
       },
       {
-        "id": -16002,
-        "name": "Bills D/ST",
-        "positionId": 16,
-        "proTeamId": 2,
-        "injuryStatus": null,
-        "lineupSlotId": 16
-      },
-      {
         "id": 17372,
         "name": "Chris Boswell",
         "positionId": 5,
         "proTeamId": 23,
         "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 17
+      },
+      {
+        "id": -16018,
+        "name": "Saints D/ST",
+        "positionId": 16,
+        "proTeamId": 18,
+        "injuryStatus": null,
+        "lineupSlotId": 16
       }
     ]
   },
@@ -1378,14 +1378,6 @@
         "lineupSlotId": 20
       },
       {
-        "id": 4596448,
-        "name": "Bucky Irving",
-        "positionId": 2,
-        "proTeamId": 27,
-        "injuryStatus": "DOUBTFUL",
-        "lineupSlotId": 20
-      },
-      {
         "id": 4239993,
         "name": "Tee Higgins",
         "positionId": 3,
@@ -1399,7 +1391,7 @@
         "positionId": 1,
         "proTeamId": 30,
         "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 21
+        "lineupSlotId": 20
       },
       {
         "id": 4241416,
