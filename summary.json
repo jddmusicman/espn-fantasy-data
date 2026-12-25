@@ -53,7 +53,7 @@
         "positionId": 2,
         "proTeamId": 7,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 23
       },
       {
         "id": 4702555,
@@ -76,7 +76,7 @@
         "name": "Kyle Monangai",
         "positionId": 2,
         "proTeamId": 3,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -133,7 +133,7 @@
         "positionId": 2,
         "proTeamId": 28,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 23
+        "lineupSlotId": 20
       },
       {
         "id": 4600981,
@@ -190,7 +190,7 @@
         "name": "Quinshon Judkins",
         "positionId": 2,
         "proTeamId": 5,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 2
       },
       {
@@ -401,7 +401,7 @@
         "positionId": 16,
         "proTeamId": 16,
         "injuryStatus": null,
-        "lineupSlotId": 20
+        "lineupSlotId": 16
       },
       {
         "id": 4431299,
@@ -433,7 +433,7 @@
         "positionId": 16,
         "proTeamId": 7,
         "injuryStatus": null,
-        "lineupSlotId": 16
+        "lineupSlotId": 20
       },
       {
         "id": -16025,
@@ -466,7 +466,7 @@
         "name": "Bijan Robinson",
         "positionId": 2,
         "proTeamId": 1,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 2
       },
       {
@@ -554,7 +554,7 @@
         "name": "KC Concepcion",
         "positionId": 3,
         "proTeamId": 5,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 20
       },
       {
@@ -854,7 +854,7 @@
         "name": "Mike Evans",
         "positionId": 3,
         "proTeamId": 25,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -862,7 +862,7 @@
         "name": "Kyle Pitts Sr.",
         "positionId": 4,
         "proTeamId": 1,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 6
       },
       {
@@ -1098,7 +1098,7 @@
         "name": "Carnell Tate",
         "positionId": 3,
         "proTeamId": 10,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -1228,7 +1228,7 @@
         "name": "Drake London",
         "positionId": 3,
         "proTeamId": 1,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 4
       },
       {
@@ -1391,7 +1391,7 @@
         "positionId": 3,
         "proTeamId": 4,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 4
       },
       {
         "id": 4360310,
@@ -1415,7 +1415,7 @@
         "positionId": 4,
         "proTeamId": 16,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
+        "lineupSlotId": 6
       },
       {
         "id": 4432577,
@@ -1431,7 +1431,7 @@
         "positionId": 4,
         "proTeamId": 18,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 6
+        "lineupSlotId": 20
       },
       {
         "id": 4249087,
@@ -1446,8 +1446,8 @@
         "name": "Deebo Samuel Sr.",
         "positionId": 3,
         "proTeamId": 25,
-        "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 4
+        "injuryStatus": "OUT",
+        "lineupSlotId": 20
       },
       {
         "id": 4241478,
