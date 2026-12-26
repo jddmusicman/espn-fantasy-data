@@ -278,7 +278,7 @@
         "name": "Tyler Goodson",
         "positionId": 2,
         "proTeamId": 6,
-        "injuryStatus": "INJURY_RESERVE",
+        "injuryStatus": "QUESTIONABLE",
         "lineupSlotId": 20
       },
       {
@@ -1520,8 +1520,8 @@
         "name": "Chase Brown",
         "positionId": 2,
         "proTeamId": 4,
-        "injuryStatus": "QUESTIONABLE",
-        "lineupSlotId": 2
+        "injuryStatus": "OUT",
+        "lineupSlotId": 20
       },
       {
         "id": 4685472,
@@ -1596,14 +1596,6 @@
         "lineupSlotId": 20
       },
       {
-        "id": 4431431,
-        "name": "Corey Kiner",
-        "positionId": 2,
-        "proTeamId": 17,
-        "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
-      },
-      {
         "id": 4688813,
         "name": "Josh Downs",
         "positionId": 3,
@@ -1634,6 +1626,14 @@
         "proTeamId": 27,
         "injuryStatus": null,
         "lineupSlotId": 16
+      },
+      {
+        "id": 4035886,
+        "name": "Khalil Herbert",
+        "positionId": 2,
+        "proTeamId": 1,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 2
       }
     ]
   }
