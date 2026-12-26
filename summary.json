@@ -380,14 +380,6 @@
         "lineupSlotId": 2
       },
       {
-        "id": 4360689,
-        "name": "Tyler Shough",
-        "positionId": 1,
-        "proTeamId": 18,
-        "injuryStatus": "OUT",
-        "lineupSlotId": 20
-      },
-      {
         "id": 2971573,
         "name": "Ka'imi Fairbairn",
         "positionId": 5,
@@ -417,15 +409,7 @@
         "positionId": 1,
         "proTeamId": 16,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 0
-      },
-      {
-        "id": 4363538,
-        "name": "Chad Ryland",
-        "positionId": 5,
-        "proTeamId": 22,
-        "injuryStatus": "ACTIVE",
-        "lineupSlotId": 17
+        "lineupSlotId": 20
       },
       {
         "id": -16007,
@@ -442,6 +426,22 @@
         "proTeamId": 25,
         "injuryStatus": null,
         "lineupSlotId": 20
+      },
+      {
+        "id": 4837248,
+        "name": "Fernando Mendoza",
+        "positionId": 1,
+        "proTeamId": 13,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 0
+      },
+      {
+        "id": 3124679,
+        "name": "Jason Sanders",
+        "positionId": 5,
+        "proTeamId": 20,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 17
       }
     ]
   },
