@@ -1537,7 +1537,7 @@
         "positionId": 4,
         "proTeamId": 11,
         "injuryStatus": "ACTIVE",
-        "lineupSlotId": 23
+        "lineupSlotId": 20
       },
       {
         "id": 4259545,
@@ -1604,22 +1604,6 @@
         "lineupSlotId": 20
       },
       {
-        "id": 4912274,
-        "name": "Sione Vaki",
-        "positionId": 2,
-        "proTeamId": 8,
-        "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
-      },
-      {
-        "id": 4869461,
-        "name": "Trey Smack",
-        "positionId": 5,
-        "proTeamId": 9,
-        "injuryStatus": "ACTIVE",
-        "lineupSlotId": 20
-      },
-      {
         "id": -16027,
         "name": "Buccaneers D/ST",
         "positionId": 16,
@@ -1634,6 +1618,22 @@
         "proTeamId": 1,
         "injuryStatus": "ACTIVE",
         "lineupSlotId": 2
+      },
+      {
+        "id": 4870808,
+        "name": "Jeremiyah Love",
+        "positionId": 2,
+        "proTeamId": 22,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 20
+      },
+      {
+        "id": 5081432,
+        "name": "Antonio Williams",
+        "positionId": 3,
+        "proTeamId": 28,
+        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 23
       }
     ]
   }
