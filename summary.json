@@ -166,7 +166,7 @@
         "name": "Christian McCaffrey",
         "positionId": 2,
         "proTeamId": 25,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "DOUBTFUL",
         "lineupSlotId": 2
       },
       {
@@ -1478,7 +1478,7 @@
         "name": "Emanuel Wilson",
         "positionId": 2,
         "proTeamId": 26,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 2
       },
       {
