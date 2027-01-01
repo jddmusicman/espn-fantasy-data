@@ -254,7 +254,7 @@
         "name": "Harrison Butker",
         "positionId": 5,
         "proTeamId": 12,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 17
       },
       {
@@ -344,7 +344,7 @@
         "name": "DJ Moore",
         "positionId": 3,
         "proTeamId": 2,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 4
       },
       {
@@ -700,7 +700,7 @@
         "name": "Denzel Boston",
         "positionId": 3,
         "proTeamId": 5,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 4
       },
       {
@@ -862,7 +862,7 @@
         "name": "Kyle Pitts Sr.",
         "positionId": 4,
         "proTeamId": 1,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 6
       },
       {
@@ -1098,7 +1098,7 @@
         "name": "Carnell Tate",
         "positionId": 3,
         "proTeamId": 10,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "lineupSlotId": 20
       },
       {
@@ -1186,7 +1186,7 @@
         "name": "Chris Boswell",
         "positionId": 5,
         "proTeamId": 23,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 17
       },
       {
@@ -1220,7 +1220,7 @@
         "name": "CeeDee Lamb",
         "positionId": 3,
         "proTeamId": 6,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "DOUBTFUL",
         "lineupSlotId": 4
       },
       {
@@ -1228,7 +1228,7 @@
         "name": "Drake London",
         "positionId": 3,
         "proTeamId": 1,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lineupSlotId": 4
       },
       {
